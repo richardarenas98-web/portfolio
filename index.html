@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rasean Leigh Arenas | Creative Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons for aesthetic vectors -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom font import for a modern look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d0d0d; /* Dark background */
+            color: #e5e5e5; /* Light text */
+        }
+        .section-title {
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 4px;
+            background-color: #3b82f6; /* Blue accent */
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation (Fixed for easy access) -->
+    <header class="sticky top-0 z-50 bg-black/80 backdrop-blur-sm shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold text-[#3b82f6] tracking-tight">R.L.A.</h1>
+            <nav class="space-x-4">
+                <a href="#about" class="text-sm font-medium hover:text-white transition duration-200">About</a>
+                <a href="#skills" class="text-sm font-medium hover:text-white transition duration-200">Skills</a>
+                <a href="#work" class="text-sm font-medium hover:text-white transition duration-200">Work</a>
+                <a href="#contact" class="px-3 py-1 bg-[#3b82f6] text-white text-sm font-semibold rounded-full hover:bg-blue-600 transition duration-200">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-24">
+
+        <!-- 1. Hero Section -->
+        <section id="hero" class="pt-8 pb-16">
+            <div class="flex flex-col md:flex-row items-center md:space-x-12">
+                <div class="md:w-3/5">
+                    <p class="text-xl font-medium text-blue-400 mb-2">Hello, I'm</p>
+                    <h2 class="text-6xl sm:text-7xl font-extrabold leading-tight tracking-tighter text-white">
+                        RASEAN LEIGH <span class="text-[#3b82f6]">ARENAS</span>
+                    </h2>
+                    <p class="mt-4 text-2xl font-light text-gray-400">
+                        Digital Marketing Specialist, Graphic Designer, and dedicated Technical Support professional.
+                    </p>
+                    <p class="mt-6 text-lg text-gray-500 max-w-2xl">
+                        I specialize in creating engaging digital campaigns, designing compelling visuals, and leveraging technical expertise to achieve measurable business results.
+                    </p>
+                    <div class="mt-8 flex space-x-4">
+                        <a href="#work" class="flex items-center space-x-2 px-6 py-3 bg-[#3b82f6] text-white font-semibold rounded-lg hover:bg-blue-600 transition duration-300 shadow-lg shadow-blue-500/50">
+                            View Portfolio <i data-lucide="arrow-right" class="w-5 h-5 ml-1"></i>
+                        </a>
+                        <a href="#contact" class="flex items-center space-x-2 px-6 py-3 border border-gray-600 text-gray-300 font-semibold rounded-lg hover:bg-gray-800 transition duration-300">
+                            Get In Touch <i data-lucide="mail" class="w-5 h-5 ml-1"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Simple Profile Image Placeholder (Replace with actual image if available) -->
+                <div class="md:w-2/5 mt-10 md:mt-0 flex justify-center">
+                    <div class="w-64 h-64 bg-gray-800 rounded-full flex items-center justify-center border-4 border-blue-500/50 p-1">
+                        <i data-lucide="layers-3" class="w-24 h-24 text-blue-500"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Core Skills Section -->
+        <section id="skills" class="py-16">
+            <h3 class="text-3xl font-bold section-title text-white">Core Competencies</h3>
+
+            <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <!-- Skill Card 1: Digital Marketing -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-xl hover:shadow-blue-500/30 transition duration-300 border border-gray-700">
+                    <i data-lucide="megaphone" class="w-8 h-8 text-blue-400 mb-3"></i>
+                    <h4 class="text-xl font-semibold mb-2 text-white">Digital Marketing Strategy</h4>
+                    <ul class="text-sm text-gray-400 space-y-1 list-disc pl-5">
+                        <li>Content Planning & Optimization</li>
+                        <li>Email & SMS Campaign Management</li>
+                        <li>Social Media Data Analysis (Comments, Reach, Engagement)</li>
+                        <li>Performance Tracking & Reporting</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 2: Graphic Design -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-xl hover:shadow-blue-500/30 transition duration-300 border border-gray-700">
+                    <i data-lucide="figma" class="w-8 h-8 text-blue-400 mb-3"></i>
+                    <h4 class="text-xl font-semibold mb-2 text-white">Visual Design & Branding</h4>
+                    <ul class="text-sm text-gray-400 space-y-1 list-disc pl-5">
+                        <li>Figma & Canva Proficiency</li>
+                        <li>Designing Campaign & Product Visuals</li>
+                        <li>Brand Consistency Across Channels</li>
+                        <li>Mobile-Optimized Assets</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 3: Video Editing -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-xl hover:shadow-blue-500/30 transition duration-300 border border-gray-700">
+                    <i data-lucide="monitor-play" class="w-8 h-8 text-blue-400 mb-3"></i>
+                    <h4 class="text-xl font-semibold mb-2 text-white">Video Production & Editing</h4>
+                    <ul class="text-sm text-gray-400 space-y-1 list-disc pl-5">
+                        <li>CapCut Editing Tools</li>
+                        <li>Adding Subtitles and Transitions</li>
+                        <li>Content Trimming and Enhancement</li>
+                        <li>Creating Engaging Short-Form Video Content</li>
+                    </ul>
+                </div>
+
+                <!-- Skill Card 4: Technical & Support -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-xl hover:shadow-blue-500/30 transition duration-300 border border-gray-700">
+                    <i data-lucide="headphones" class="w-8 h-8 text-blue-400 mb-3"></i>
+                    <h4 class="text-xl font-semibold mb-2 text-white">Technical & Customer Support</h4>
+                    <ul class="text-sm text-gray-400 space-y-1 list-disc pl-5">
+                        <li>eSIM Troubleshooting & Activation</li>
+                        <li>Zendesk/CRM Ticketing Management</li>
+                        <li>High CSAT Scores & Empathetic Support</li>
+                        <li>Account Management & Billing</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Portfolio Work Section -->
+        <section id="work" class="py-16">
+            <h3 class="text-3xl font-bold section-title text-white">Featured Work & Projects</h3>
+            <p class="mt-4 text-gray-500">A collection of graphic design and video editing work created for digital campaigns and product promotion.</p>
+
+            <div class="mt-12 space-y-16">
+                
+                <!-- Project Card 1: Graphic Design Samples -->
+                <div class="bg-gray-900 p-8 rounded-xl shadow-2xl border border-gray-700/50">
+                    <div class="flex flex-col lg:flex-row lg:space-x-10">
+                        <div class="lg:w-1/2 mb-6 lg:mb-0">
+                            <!-- Display both uploaded images side-by-side -->
+                            <div class="grid grid-cols-2 gap-4 h-64">
+                                <a href="uploaded:Frame 15.jpg-bcfda3a8-683b-4231-be63-5fed0c49471a" target="_blank" rel="noopener noreferrer" class="block w-full h-full">
+                                    <img src="uploaded:Frame 15.jpg-bcfda3a8-683b-4231-be63-5fed0c49471a" alt="Sectional Super Savings Graphic" class="w-full h-full object-cover rounded-lg border border-blue-500/50 hover:opacity-90 transition duration-300"/>
+                                </a>
+                                <a href="uploaded:600X600.jpg-795708fc-9b55-4a5b-aa2f-1aa4667890e2" target="_blank" rel="noopener noreferrer" class="block w-full h-full">
+                                    <img src="uploaded:600X600.jpg-795708fc-9b55-4a5b-aa2f-1aa4667890e2" alt="$600 Off Purchase Graphic" class="w-full h-full object-cover rounded-lg border border-blue-500/50 hover:opacity-90 transition duration-300"/>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="lg:w-1/2">
+                            <h4 class="text-2xl font-bold text-white mb-2">Campaign Graphics & Visuals</h4>
+                            <p class="text-blue-400 font-medium mb-4">Role: Graphic Designer & Digital Marketer</p>
+                            <p class="text-gray-400 mb-6">
+                                Developed a range of campaign and product visuals for social media, email newsletters, and SMS promotions. Focused on high-impact, brand-aligned designs using **Figma** and **Canva** to maximize click-through and engagement rates. The samples above demonstrate effective use of promotional messaging and product integration.
+                            </p>
+                            <a href="https://www.figma.com/design/DWL3s4E5eVZAcgteibqTFS/MY-SAMPLE-WORKS?node-id=0-1&t=TEQ7HXLvF3zIZgfh-1" target="_blank" class="inline-flex items-center space-x-2 px-4 py-2 bg-blue-500 text-white font-semibold rounded-full hover:bg-blue-600 transition duration-300">
+                                View Figma Sample Works <i data-lucide="external-link" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 2: Video Editing Samples -->
+                <div class="bg-gray-900 p-8 rounded-xl shadow-2xl border border-gray-700/50">
+                    <div class="flex flex-col lg:flex-row lg:space-x-10">
+                        <div class="lg:w-1/2 mb-6 lg:mb-0 order-first lg:order-last">
+                            <!-- Placeholder image for visual appeal -->
+                            <a href="https://drive.google.com/drive/folders/1_gvgAgLLwtFTmxyRPFf3fQWW4hXAYrr?usp=drive_link" target="_blank" rel="noopener noreferrer">
+                                <div class="w-full h-64 bg-gray-800 rounded-lg flex items-center justify-center overflow-hidden border border-blue-500/50 hover:opacity-90 transition duration-300">
+                                    <i data-lucide="video" class="w-16 h-16 text-blue-500 opacity-50"></i>
+                                    <img src="https://placehold.co/600x400/1f2937/d1d5db?text=Video+Editing+Preview" alt="Video Editing Preview" class="absolute w-full h-full object-cover opacity-20">
+                                </div>
+                            </a>
+                        </div>
+                        <div class="lg:w-1/2 order-last lg:order-first">
+                            <h4 class="text-2xl font-bold text-white mb-2">Edited Video Content</h4>
+                            <p class="text-blue-400 font-medium mb-4">Role: Video Editor & Content Creator</p>
+                            <p class="text-gray-400 mb-6">
+                                Managed end-to-end video editing workflows using **CapCut**, focusing on improving content quality through dynamic transitions, precise trimming, and adding essential elements like subtitles to enhance audience interaction and accessibility.
+                            </p>
+                            <a href="https://drive.google.com/drive/folders/1_gvgAgLLwtFTmxyRPFf3fQWW4hXAYrr?usp=drive_link" target="_blank" class="inline-flex items-center space-x-2 px-4 py-2 bg-blue-500 text-white font-semibold rounded-full hover:bg-blue-600 transition duration-300">
+                                View Google Drive Video Samples <i data-lucide="external-link" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. Contact Section -->
+        <section id="contact" class="py-16">
+            <h3 class="text-3xl font-bold section-title text-white">Let's Connect</h3>
+            <p class="mt-4 text-gray-500 max-w-2xl">
+                Ready to collaborate on your next digital marketing, design, or technical project? Feel free to reach out directly.
+            </p>
+            <div class="mt-10 bg-gray-800 p-8 rounded-xl shadow-xl border border-gray-700/50 inline-block">
+                <div class="space-y-4">
+                    <p class="flex items-center space-x-3 text-lg text-gray-300">
+                        <i data-lucide="mail" class="w-6 h-6 text-blue-400"></i>
+                        <span class="font-medium">Email:</span>
+                        <a href="mailto:raseanleigh@gmail.com" class="text-white hover:text-blue-400 transition duration-200">raseanleigh@gmail.com</a>
+                    </p>
+                    <p class="flex items-center space-x-3 text-lg text-gray-300">
+                        <i data-lucide="phone" class="w-6 h-6 text-blue-400"></i>
+                        <span class="font-medium">Phone:</span>
+                        <a href="tel:+639812507996" class="text-white hover:text-blue-400 transition duration-200">09812507996</a>
+                    </p>
+                    <p class="flex items-center space-x-3 text-lg text-gray-300">
+                        <i data-lucide="map-pin" class="w-6 h-6 text-blue-400"></i>
+                        <span class="font-medium">Location:</span>
+                        <span class="text-white">Cabancalan Mandaue City</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-gray-800 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center text-gray-500 text-sm">
+            <p>&copy; 2025 Rasean Leigh Arenas. All Rights Reserved. | Built with Tailwind CSS.</p>
+        </div>
+    </footer>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
